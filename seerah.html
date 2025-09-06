@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Seerah — Chapters</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Merriweather:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./scripts.js"></script>
+</head>
+<body class="page-seerah">
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo"><div class="site-title">سیرت النبی ﷺ</div></div>
+      <nav class="main-nav"><ul class="nav-list"><li><a href="./index.html">Home</a></li></ul></nav>
+    </div>
+  </header>
+
+  <main class="seerah-layout container">
+    <aside class="chapters-nav" id="chapters-nav">
+      <h3>ابواب</h3>
+      <ul id="chapters-list"></ul>
+    </aside>
+
+    <article class="chapter-view" id="chapter-view">
+      <div class="manuscript">
+        <div class="manuscript-header">
+          <h2 id="chapter-title">(ابواب کا عنوان)</h2>
+          <div class="ornamental-divider"></div>
+        </div>
+        <div id="chapter-content" class="manuscript-content">
+          <!-- Chapter content will be injected here. Place full Urdu text from the book into data/chapters.json or paste here after verifying rights. -->
+          <p class="placeholder">مرتب کرنے کی خاطر، ہر باب کی مکمل عبارت یہاں شامل کریں۔</p>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer container">All content taken from Aakhri Nabi ki Pyari Seerat - Dawat-e-Islami Publication.</footer>
+
+  <div id="modal" class="modal" aria-hidden="true"><div class="modal-panel"><button class="modal-close">✕</button><div id="modal-content"></div></div></div>
+</body>
+</html>

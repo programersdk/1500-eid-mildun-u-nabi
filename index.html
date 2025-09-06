@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>سیرت النبی ﷺ — Aakhri Nabi ki Pyari Seerat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Merriweather:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./scripts.js"></script>
+</head>
+<body class="page-home">
+  <header class="site-header premium-header" id="siteHeader">
+    <div class="container header-inner">
+      <div class="header-left">
+        <button class="hamburger nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+        <a href="./index.html" class="branding" aria-label="سیرت النبی">
+          <svg class="logo-mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="g" x1="0" x2="1">
+                <stop offset="0" stop-color="#f6e27a" />
+                <stop offset="1" stop-color="#d4b24a" />
+              </linearGradient>
+            </defs>
+            <path d="M40 8c-6 0-11 4-13 9 5-3 11-2 15 2 4 4 5 10 2 15 5-2 9-7 9-13 0-9-7-16-13-13z" fill="url(#g)"/>
+          </svg>
+          <span class="site-title">سیرت النبی ﷺ</span>
+        </a>
+      </div>
+
+      <nav class="header-center" aria-label="Main navigation">
+        <ul class="nav-list center-list">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./seerah.html">Seerah</a></li>
+          <li><a href="./timeline.html">Timeline</a></li>
+          <li><a href="./teachings.html">Teachings</a></li>
+          <li><a href="./gallery.html">Gallery</a></li>
+          <li><a href="./about.html">About</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-right">
+        <div class="icon language-switcher" id="langSwitch" title="Language">
+          <button aria-label="Switch language" class="lang-btn">اردو</button>
+          <div class="lang-sep">/</div>
+          <button aria-label="Switch language" class="lang-btn en">EN</button>
+        </div>
+
+        <button class="icon search-toggle" id="searchToggle" aria-label="Search">🔍</button>
+
+        <button class="icon dark-toggle" id="darkToggle" aria-label="Toggle dark mode">🌙</button>
+      </div>
+    </div>
+
+    <!-- Side drawer for mobile -->
+    <aside class="side-drawer" id="sideDrawer" aria-hidden="true">
+      <div class="drawer-head">
+        <a href="./index.html" class="drawer-branding"><svg class="logo-mark"></svg><span>سیرت النبی ﷺ</span></a>
+        <button class="drawer-close" id="drawerClose" aria-label="Close menu">✕</button>
+      </div>
+      <nav class="drawer-nav">
+        <ul>
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./seerah.html">Seerah</a></li>
+          <li><a href="./timeline.html">Timeline</a></li>
+          <li><a href="./teachings.html">Teachings</a></li>
+        </ul>
+      </nav>
+      <div class="drawer-pattern" aria-hidden="true"></div>
+    </aside>
+
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner container">
+        <h1 class="hero-title">خاتم النبیین محمد مصطفیٰ ﷺ</h1>
+  <p class="hero-intro">یہ ویب سائٹ حضرت محمد مصطفیٰ ﷺ کی بابرکت سیرت کو مخطوطاتی انداز میں پیش کرتی ہے — ایک ایسی پیشکش جو جمال، بصیرت اور آسان مطالعے کو یکجا کرتی ہے۔ آپ یہاں باقاعدہ ابواب، دلکش خلاصے، متحرک ٹائم لائن اور عملی سبق تلاش کریں گے تاکہ قاری ایک مربوط، خوشگوار اور روحانی مطالعہ کے بہاؤ میں داخل ہو سکے۔</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="./seerah.html">پڑھنا شروع کریں</a>
+          <a class="btn" href="./timeline.html">زندگی کا وقت نامہ</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured container">
+      <h2 class="section-title">نمایاں ابواب</h2>
+      <div class="cards" id="featured-chapters">
+        <!-- populated by scripts.js from data/chapters.json -->
+      </div>
+    </section>
+
+    <section class="search container">
+      <label for="search-input" class="sr-only">تلاش کریں</label>
+      <input id="search-input" placeholder="سیرت میں تلاش کریں..." />
+      <div id="search-results" class="search-results"></div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Sources</a>
+        <a href="#">Contact</a>
+      </div>
+      <div class="credits">All content taken from Aakhri Nabi ki Pyari Seerat - Dawat-e-Islami Publication.</div>
+      <div class="social">
+        <a aria-label="twitter" href="#" class="social-icon">t</a>
+        <a aria-label="facebook" href="#" class="social-icon">f</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-panel">
+      <button class="modal-close" aria-label="Close">✕</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+</body>
+</html>
